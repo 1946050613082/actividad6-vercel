@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Configuración Básica de un Servidor | Sergio Alejandro Celeita Angarita</title>
+
+  <style>
+    /* ===== Estilos globales ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0b0b0b, #1a1a1a);
+      color: #e0e0e0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #00d8ff;
+      text-shadow: 0 0 20px #00d8ff;
+      animation: slideIn 1.2s ease;
+    }
+
+    header p {
+      color: #aaa;
+      margin-top: 10px;
+      font-size: 1.1rem;
+      animation: fadeIn 2s ease;
+    }
+
+    section {
+      max-width: 900px;
+      margin-top: 50px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0, 224, 255, 0.2);
+      animation: fadeIn 1.8s ease;
+    }
+
+    section h2 {
+      color: #00e0ff;
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      color: #ccc;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    .highlight {
+      color: #00e0ff;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 35px;
+      background: #00e0ff;
+      color: #111;
+      font-weight: 600;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: 0.3s;
+      box-shadow: 0 0 15px #00e0ff;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #00e0ff;
+      box-shadow: 0 0 40px #00e0ff;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #888;
+      border-top: 1px solid #333;
+      padding-top: 10px;
+    }
+
+    /* Animaciones */
+    @keyframes slideIn {
+      from { transform: translateY(-20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Configuración Básica de un Servidor</h1>
+    <p>Desarrollado por <strong class="highlight">Sergio Alejandro Celeita Angarita</strong></p>
+  </header>
+
+  <section>
+    <h2>¿Qué es la configuración básica de un servidor?</h2>
+    <p>
+      La <span class="highlight">configuración básica de un servidor</span> consiste en establecer el entorno 
+      necesario para alojar una aplicación web, asegurando que pueda responder a solicitudes, 
+      manejar datos de manera eficiente y garantizar seguridad al usuario.  
+      Incluye la instalación de servicios como <strong>Node.js</strong>, la configuración de 
+      puertos y la implementación de <strong>medidas de protección</strong> como el uso de 
+      certificados SSL y firewalls.
+    </p>
+  </section>
+
+  <section>
+    <h2>Objetivo del Proyecto</h2>
+    <p>
+      Este proyecto tiene como finalidad demostrar la creación y puesta en marcha 
+      de un servidor Express.js dentro de un entorno de desarrollo moderno como 
+      <span class="highlight">GitHub Codespaces</span>.  
+      A través de esta práctica se aplican conceptos fundamentales de 
+      <strong>infraestructura web</strong> y <strong>seguridad en despliegue</strong>.
+    </p>
+    <a href="#" class="btn">Ver Servidor en Acción</a>
+  </section>
+
+  <footer>
+    © 2025 | Proyecto académico por Sergio Alejandro Celeita Angarita · 
+    “Conectando tecnología, conocimiento y eficiencia.”
+  </footer>
+
+</body>
+</html>
